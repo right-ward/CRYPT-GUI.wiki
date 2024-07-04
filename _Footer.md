@@ -1,0 +1,1 @@
+This wiki and it's content are licenced under [CC0-v1.0 Public domain dedication](https://github.com/ninja-left/CRYPT-GUI/blob/main/LICENSE_WIKI) License.
