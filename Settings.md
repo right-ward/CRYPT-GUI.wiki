@@ -1,4 +1,3 @@
-# CRYPT Settings
 ## How can I change the settings?
 Currently, you (user) may use any file editor to edit `config.yaml` file. In near future, a new window would open when you press Config button.
 
