@@ -1,0 +1,2 @@
+There're no bugs as far as I know.
+If you encounter any, [open an issue](https://github.com/ninja-left/CRYPT-GUI/issues/new?assignees=&labels=bug&projects=&template=bug-report.md&title=%5BBUG%5D+-+Short+description) to inform me.
