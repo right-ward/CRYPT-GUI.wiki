@@ -12,4 +12,4 @@ Delete the `config.yaml` and re-run `Crypt.py`. You may also copy everything in 
 Download it again from [project repository](https://github.com/ninja-left/CRYPT-GUI/blob/main/default_config.yaml).
 
 ## My questions are not listed here. What should I do?
-[Open an issue](https://github.com/ninja-left/CRYPT-GUI/issues/new?assignees=&labels=bug&projects=&template=bug-report.md&title=%5BBUG%5D+-+Short+description) about it.
+[Open an issue](https://github.com/ninja-left/CRYPT-GUI/issues/new?assignees=ninja-left&labels=question&projects=&template=question.md&title=%5BQUESTION%5D+-+Short+Title) about it.
